@@ -32,4 +32,4 @@ _MoSCoW_
 *
 
 ### Plan van aanpak 
-na het analyseren is de volgende stap het [Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen)
+na het analyseren is de volgende stap het [Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen) van mijn component
