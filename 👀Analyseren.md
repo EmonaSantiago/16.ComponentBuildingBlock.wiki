@@ -6,7 +6,7 @@ De opdracht is in verdere werking van de **mijn oba** project. _Het Team:_ Ivar,
 _De behandelde **componenten** van het team:_
 * **Emona:** Inlog formulier
 * Ivar: Hulp/chatbot
-* Trisjan:
+* Trisjan: Caroussel
 * Eliza: tabel
 * Duneya: Navigatie
 
