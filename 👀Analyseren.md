@@ -30,3 +30,6 @@ _MoSCoW_
 
 **Would**
 *
+
+### Plan van aanpak 
+na het analyseren is de volgende stap het [Ontwerpen]()
