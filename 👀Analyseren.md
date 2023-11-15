@@ -11,3 +11,22 @@ _De behandelde **componenten** van het team:_
 * Duneya: Navigatie
 
 De componenten die behandeld worden zijn een **Must** voor de opdrachtgever. Wij hebben als team de componenten verdeeld en zijn het nu individueel verder in aan te verdiepen. 
+
+## Mijn Component 
+De component dat ik behandel is de **inlog systeem** van het project. Bij Mijn Oba gaat het om een (familie)account te beheren. Om mijn oba te kunnen gebruiken moet je eerst kunnen inloggen. 
+
+## Inlog formulier analyse
+_MoSCoW_
+**Must**
+* Duidelijke overzichtelijke inlog systeem
+* Sign in met gegevens
+* Meerdere accounts vertonen voor de hele Familie 
+
+**Should**
+*
+
+**Could**
+* 
+
+**Would**
+*
