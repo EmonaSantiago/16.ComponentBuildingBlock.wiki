@@ -1,5 +1,10 @@
-Welcome to the 16.ComponentBuildingBlock wiki!
+**Deeltaak:** Component Library
+* De focus ligt op het ontwerpen en bouwen van een robuust, goed werkend component, waarin de belangen van de eindgebruiker centraal staan.
+_Let op: Progressive enhanced, Toegankelijk, Responsive, Performing_
 
+***
+
+Welcome to the 16.ComponentBuildingBlock wiki!
 **Navigeren door de Wiki**
 * [👀Analyseren](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%91%80Analyseren)
 * [✍️Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen)
