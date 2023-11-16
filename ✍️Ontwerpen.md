@@ -42,3 +42,6 @@ Het idee van het inlog systeem is dat je ook een familie account kan hebben.
 **Het doel van mijn breakdown schets,** Door het maken van een snelle breakdown schets heb ik gelijk een beeld gekregen van hoe ik dit ga bouwen. 
 
 <img width="671" alt="Schermafbeelding 2023-11-16 om 16 33 49" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/bb3353e7-2ed9-43fe-ad9e-3a8e204d14f9">
+
+
+**Na het component duidelijk te hebben staan ga ik verder naar de volgende fase: ✨[Bouw fase](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%9B%A0Bouwen)✨**
