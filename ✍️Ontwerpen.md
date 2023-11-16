@@ -1,10 +1,12 @@
 **Ontwerpen** Onderzoek variaties voor jouw component met behulp van een morphological chart. Bespreek je ideeen met een docent voordat je verder gaat. Als je een GO hebt gekregen maak je een breakdownschets met de HTML, CSS en JS code voor het component. Schets hoe je responsive, progressive enhancement, performance en toegankelijkheid toepast.
 
 # ✨Ontwerp fase✨
-### Navigeer door het ontwerp fase heen!
-- []()
-- []()
-- []()
+### 🔎Navigeer door het ontwerp fase heen!
+- [De Inlog component]()
+- [Morphological Chart]()
+- [Figma Ontwerpen]()
+- [Atomic Design]()
+- [Breakdown schets]()
 
 ## De Inlog component
 **De inlog component** is nog niet eerder gecreëerd, dus start ik scratch. Hierbij kijk ik naar de rest van de website als een hulp styleguide. 
