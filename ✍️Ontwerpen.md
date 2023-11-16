@@ -18,8 +18,8 @@ Het idee van het inlog systeem is dat je ook een familie account kan hebben.
 
 ## Figma Ontwerpen
 
-<img width="500" alt="Schermafbeelding 2023-11-16 om 15 34 07" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/f1a2047d-9d3d-41c4-abba-c9922211e02e">
-<img width="520" alt="Schermafbeelding 2023-11-16 om 15 34 29" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/1d6e1792-7e6e-4c53-aa15-0bf98daece02">
+<img width="400" alt="Schermafbeelding 2023-11-16 om 15 34 07" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/f1a2047d-9d3d-41c4-abba-c9922211e02e">
+<img width="420" alt="Schermafbeelding 2023-11-16 om 15 34 29" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/1d6e1792-7e6e-4c53-aa15-0bf98daece02">
 
 **Akkoord van teamleden**, Ik heb het idee en ontwerpen gedeeld met het Team. Zij hebben gekozen voor het 2de ontwerp. Dus dit is mijn GO om mij verder in te gaan verdiepen op het component.
 
