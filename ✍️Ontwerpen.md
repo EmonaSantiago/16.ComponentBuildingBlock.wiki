@@ -38,6 +38,6 @@ Het idee van het inlog systeem is dat je ook een familie account kan hebben.
 <img width="400" alt="Schermafbeelding 2023-11-16 om 16 07 53" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/dea0cd23-23e0-4752-a82f-7f2cd4b61265">
 <img width="926" alt="Schermafbeelding 2023-11-16 om 16 20 20" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/79b5e01c-d155-482b-90c0-87ed8ce5f5a1">
 
-
-
 ## Breakdown schets
+**Het doel van mijn breakdown schets,** Door het maken van een snelle breakdown schets heb ik gelijk een beeld gekregen van hoe ik dit ga bouwen. 
+<img width="671" alt="Schermafbeelding 2023-11-16 om 16 33 49" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/bb3353e7-2ed9-43fe-ad9e-3a8e204d14f9">
