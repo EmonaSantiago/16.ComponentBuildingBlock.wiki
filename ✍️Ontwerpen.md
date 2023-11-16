@@ -9,18 +9,19 @@ Om een beter beeld te krijgen van het inlog systeem heb ik een paar voorbeelden 
 Het idee van het inlog systeem is dat je ook een familie account kan hebben. 
 <img width="1142" alt="Schermafbeelding 2023-11-16 om 15 08 34" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/91743c79-c8c0-4c89-8818-7c7e6285472b">
 
-### Morphological Chart
+## Morphological Chart
 **Wat is een Morphological Chart?** een visuele manier om de noodzakelijke productfunctionaliteit vast te leggen en alternatieve manieren en combinaties te verkennen om die functionaliteit te bereiken . Voor elk element van de productfunctie kunnen er een aantal mogelijke oplossingen zijn.
 
 **Mijn bevindingen van het gebruiken van de Morpological Chart**, Ik heb dit weleens eerder gebruikt. Het helpt me snel differentiatie te vinden aan mijn ontwerpen en ideeën. 
 
 <img width="1140" alt="Schermafbeelding 2023-11-16 om 15 10 40" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/a35e2b1e-9571-4849-a75f-15e85f1c928f">
 
-### Figma Ontwerpen
+## Figma Ontwerpen
 
 <img width="500" alt="Schermafbeelding 2023-11-16 om 15 34 07" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/f1a2047d-9d3d-41c4-abba-c9922211e02e">
 <img width="520" alt="Schermafbeelding 2023-11-16 om 15 34 29" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/1d6e1792-7e6e-4c53-aa15-0bf98daece02">
 
 **Akkoord van teamleden**, Ik heb het idee en ontwerpen gedeeld met het Team. Zij hebben gekozen voor het 2de ontwerp. Dus dit is mijn GO om mij verder in te gaan verdiepen op het component.
 
-### Atomic Design
+## Atomic Design
+## Breakdown schets
