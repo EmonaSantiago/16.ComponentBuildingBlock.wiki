@@ -2,11 +2,11 @@
 
 # ✨Ontwerp fase✨
 ### 🔎Navigeer door het ontwerp fase heen!
-- [De Inlog component]()
-- [Morphological Chart]()
-- [Figma Ontwerpen]()
-- [Atomic Design]()
-- [Breakdown schets]()
+- [De Inlog component](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen#de-inlog-component)
+- [Morphological Chart](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen#morphological-chart)
+- [Figma Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen#figma-ontwerpen)
+- [Atomic Design](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen#atomic-design)
+- [Breakdown schets](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen#breakdown-schets)
 
 ## De Inlog component
 **De inlog component** is nog niet eerder gecreëerd, dus start ik scratch. Hierbij kijk ik naar de rest van de website als een hulp styleguide. 
