@@ -24,7 +24,13 @@ Het idee van het inlog systeem is dat je ook een familie account kan hebben.
 **Akkoord van teamleden**, Ik heb het idee en ontwerpen gedeeld met het Team. Zij hebben gekozen voor het 2de ontwerp. Dus dit is mijn GO om mij verder in te gaan verdiepen op het component.
 
 ## Atomic Design
-<img width="400" alt="Schermafbeelding 2023-11-16 om 16 07 53" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/dea0cd23-23e0-4752-a82f-7f2cd4b61265">
+**Wat is het concept van Atomic Design?**
+
+**Atomic Design** is een visuele identiteitssysteemmethodologie die het hele proces scheidt bij het ontwikkelen van visuele systemen op een meer georganiseerde manier met behulp van atomen, moleculen, organismen, sjablonen en pagina's .
+ 
+<img width="200" alt="Schermafbeelding 2023-11-16 om 16 07 53" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/dea0cd23-23e0-4752-a82f-7f2cd4b61265">
+<img width="426" alt="Schermafbeelding 2023-11-16 om 16 20 20" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/79b5e01c-d155-482b-90c0-87ed8ce5f5a1">
+
 
 
 ## Breakdown schets
