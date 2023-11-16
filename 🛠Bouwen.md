@@ -7,6 +7,10 @@ Het starten van een **sveltekit project**
 2. cd
 3. npm i
 4. npm run dev
+<img width="400" alt="Schermafbeelding 2023-11-16 om 16 50 37" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/c2c84362-54c4-4828-a9dd-a52ee2e0e713">
+<img width="550" alt="Schermafbeelding 2023-11-16 om 16 50 16" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/3ebb3f39-bc67-4339-8df9-08ad4f60c48e">
+
+
 
 ## De Breakdown schets
 **Het doel van mijn breakdown schets,** Door het maken van een snelle breakdown schets heb ik gelijk een beeld gekregen van hoe ik dit ga bouwen.
