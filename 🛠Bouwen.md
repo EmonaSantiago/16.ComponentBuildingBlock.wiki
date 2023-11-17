@@ -21,3 +21,7 @@ Het starten van een **sveltekit project**
 <img width="1011" alt="Schermafbeelding 2023-11-16 om 16 48 31" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/f279e4c3-c39a-40b2-b253-5b00ea75a8e5">
 
 In **de afbeelding hier boven** is het uiteindelijk component waar ik mijn focus op zet bij het bouwen. 
+
+### Versie 01
+<img width="1000" alt="Schermafbeelding 2023-11-17 om 10 37 58" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/0bfe37a2-d444-4994-8210-64ce4be38082">
+
