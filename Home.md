@@ -5,7 +5,10 @@ _Let op: Progressive enhanced, Toegankelijk, Responsive, Performing_
 ***
 
 Welcome to the 16.ComponentBuildingBlock wiki!
-**Navigeren door de Wiki**
+
+### Navigeren door de Wiki
+
+**De nieuwste versie 2.0 ...**
 * [👀Analyseren](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%91%80Analyseren)
 * [🔍2.0 Analyseren](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%A82.0-Analyseren)
 * [✍️Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen)
