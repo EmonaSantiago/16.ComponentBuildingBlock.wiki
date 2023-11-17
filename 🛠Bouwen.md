@@ -18,7 +18,6 @@ Het starten van een **sveltekit project**
 <img width="571" alt="Schermafbeelding 2023-11-16 om 16 33 49" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/8d45a451-60f5-4e45-ba78-90bed0ac359d">
 
 ## Het inlog component
-## Responsive
 ### Mobile
 <img width="251" alt="Schermafbeelding 2023-11-17 om 12 14 12" src="https://github.com/EmonaSantiago/16.ComponentBuildingBlock/assets/90447045/d516eed5-e257-4d68-80c4-8feafb511b1f">
 
