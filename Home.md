@@ -12,6 +12,6 @@ Welcome to the 16.ComponentBuildingBlock wiki!
 * [👀Analyseren](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%91%80Analyseren)
 * [🔍2.0 Analyseren](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%A82.0-Analyseren)
 * [✍️Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%8D%EF%B8%8FOntwerpen)
-* [🎨2.0 Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/V2.-Ontwerpen%F0%9F%8E%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB)
+* [🎨2.0 Ontwerpen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%E2%9C%A82.0-Ontwerpen)
 * [🛠Bouwen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%9B%A0Bouwen)
 * [👩🏻‍💻Testen](https://github.com/EmonaSantiago/16.ComponentBuildingBlock/wiki/%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BBTesten)
